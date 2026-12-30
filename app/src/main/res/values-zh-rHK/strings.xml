@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">OneTune</string>
+    <string name="back_content_desc">返回</string>
+    <string name="app_desc_short">您喜愛的自訂應用程式第三方啟動器</string>
+
+    <!-- ═══════ Bottom navigation ═══════ -->
+    <string name="nav_home">主頁</string>
+    <string name="nav_settings">設定</string>
+    <string name="nav_updater">更新器</string>
+
+    <!-- ═══════ Settings ═══════ -->
+    <string name="settings_group_general">一般</string>
+    <string name="settings_language">語言</string>
+    <string name="settings_language_desc">選擇應用程式顯示語言</string>
+    <string name="language_picker_title">選擇語言</string>
+    <string name="language_picker_subtitle">選擇應用程式的顯示語言</string>
+    <string name="lang_follow_system">跟隨系統</string>
+    <string name="lang_english">English</string>
+    <string name="lang_japanese">日本語</string>
+    <string name="lang_korean">한국어</string>
+    <string name="lang_zh_hk">繁體中文（香港）</string>
+    <string name="lang_zh_tw">繁體中文（台灣）</string>
+    <string name="lang_zh_cn">简体中文</string>
+    <string name="lang_zh_fake">偽中國語</string>
+    <string name="lang_yue">粵語</string>
+    <string name="lang_yue_cn">粵語（簡體）</string>
+
+    <!-- ═══════ Home — Crash Logs ═══════ -->
+    <string name="home_group_crash_logs">最近崩潰記錄</string>
+    <string name="home_no_crash_logs">未找到崩潰記錄</string>
+
+    <!-- ═══════ Shared dialog buttons ═══════ -->
+    <string name="tangent_cancel">取消</string>
+    <string name="action_select">選擇</string>
+
+    <!-- ═══════ Updater — Header / version ═══════ -->
+    <string name="setting_updates_and_about">檢查更新及關於應用程式</string>
+    <string name="version_format">版本 %1$s</string>
+    <string name="version_tag_release">正式版</string>
+
+    <!-- ═══════ Updater — Status ═══════ -->
+    <string name="update_checking">正在檢查更新…</string>
+    <string name="update_new_version">有新版本可供下載：%1$s</string>
+    <string name="update_latest">您已使用最新版本（%1$s）</string>
+    <string name="update_server_error">檢查更新失敗（伺服器錯誤）</string>
+    <string name="update_connection_error">無法連線至 GitHub</string>
+    <string name="sign_unmatches">由於此為非官方應用程式版本，更新檢查器已停用</string>
+
+    <!-- ═══════ Updater — Download / Install ═══════ -->
+    <string name="zero_percent">0%</string>
+    <string name="progress_format">%1$d%%</string>
+    <string name="action_download">下載</string>
+    <string name="action_install">安裝</string>
+    <string name="download_failed">下載失敗</string>
+    <string name="allow_unknown_sources">請允許從未知來源安裝應用程式</string>
+    <string name="no_app_found_install">找不到可安裝 APK 的應用程式</string>
+    <string name="install_error">安裝錯誤：%1$s</string>
+
+    <!-- ═══════ Updater — Info group ═══════ -->
+    <string name="view_source_code">檢視儲存庫</string>
+    <string name="desc_source">在 GitHub 檢視此應用程式的儲存庫</string>
+    <string name="view_license">檢視許可證</string>
+    <string name="desc_license">檢視第三方及本應用程式的許可證</string>
+    <string name="view_privacy">檢閱私隱政策</string>
+    <string name="desc_privacy">了解此應用程式如何管理用戶資料</string>
+
+    <!-- ═══════ Updater — Acknowledgments ═══════ -->
+    <string name="acknowledgments">鳴謝</string>
+    <string name="credit_hehejuice_desc">本應用程式的開發者</string>
+    <string name="credit_mortis_desc">Monet 色彩協助</string>
+    <string name="credit_material_desc">本應用程式使用的 Material Design 元件</string>
+    <string name="credit_google_desc">使用 Material Design 圖示</string>
+    <string name="credit_noto_desc">本應用程式使用 Noto 字型</string>
+
+    <!-- ═══════ Cosine — Details of Acknowledge ═══════ -->
+    <string name="cosine_details_title">鳴謝詳情</string>
+    <string name="cosine_group_data">資料</string>
+    <string name="cosine_group_links">相關連結</string>
+    <string name="cosine_github_title">GitHub</string>
+    <string name="cosine_github_desc">在 GitHub 檢視儲存庫及個人檔案</string>
+    <string name="cosine_open_failed">找不到可開啟此連結的應用程式</string>
+    <string name="cosine_other_projects_title">查看「%1$s」的其他專案</string>
+
+    <!-- ═══════ Welcome — Page 1 ═══════ -->
+    <string name="welcome_to">歡迎使用</string>
+    <string name="welcome_line_1">OneTune</string>
+    <string name="welcome_disclaimer">您喜愛的自訂應用程式第三方啟動器</string>
+    <string name="welcome_continue">繼續</string>
+    <string name="tangent_exit">結束</string>
+
+    <!-- ═══════ Welcome — Page 2 (Review) ═══════ -->
+    <string name="welcome_for_your_review">請細閱</string>
+    <string name="welcome_agree_to_terms">我同意私隱政策及許可證</string>
+
+    <!-- ═══════ Welcome — Page 5 (Unknown Signature) ═══════ -->
+    <string name="welcome_unknown_signature_title">未知簽章</string>
+    <string name="welcome_unknown_signature_desc">此應用程式未經官方開發者簽署。它可能是經過修改或重新封裝的版本，並可能構成安全風險。我們強烈建議您從下方儲存庫下載官方版本。</string>
+    <string name="welcome_unknown_signature_acknowledge">我明白相關風險並希望繼續</string>
+    <string name="welcome_continue_anyway">仍然繼續</string>
+
+    <!-- ═══════ Welcome — Page 4 (All Set / Updated) ═══════ -->
+    <string name="all_set_up">準備就緒！</string>
+    <string name="all_set_up_desc">一切已準備妥當。</string>
+    <string name="all_set_up_icon_desc">準備完成</string>
+    <string name="enter_app">進入應用程式</string>
+    <string name="update_success_title">更新成功</string>
+    <string name="update_success_desc">希望您喜歡新版本！</string>
+    <string name="whats_new_title">有什麼新功能？</string>
+    <string name="whats_new_desc">點按以探索新功能</string>
+    <string name="home_no_modules_installed">未找到已安裝的 Good Lock 模組</string>
+    <string name="home_launch_module_failed">無法開啟 %1$s</string>
+    <string name="module_section_installed">已安裝</string>
+    <string name="module_section_not_installed">未安裝</string>
+    <string name="module_info_content_desc">%1$s 資訊</string>
+    <string name="module_download_content_desc">下載 %1$s</string>
+    <string name="update_latest_installed">已安裝最新版本</string>
+    <string name="update_available">有更新可用</string>
+    <string name="settings_group_other">其他</string>
+    <string name="settings_about_onetone">關於 OneTone</string>
+    <string name="settings_about_onetone_desc">版本資訊、原始碼、許可證及鳴謝</string>
+    <!-- UpdatePageActivity: Copyright row -->
+    <string name="view_copyright">版權及許可證</string>
+    <string name="desc_copyright">開源程式庫及圖示署名</string>
+
+    <!-- Copyright Activity -->
+    <string name="copyright_title">開源許可證</string>
+    <string name="copyright_license_apache_2_0">Apache License 2.0</string>
+    <string name="copyright_dialog_version_fmt">版本 %1$s</string>
+    <string name="copyright_dialog_open_url">瀏覽主頁</string>
+    <string name="copyright_dialog_close">關閉</string>
+
+    <!-- Licenses (matched to build.gradle.kts + Material Symbols) -->
+    <string name="license_material_symbols_name">Material Symbols</string>
+    <string name="license_material_symbols_author">Google</string>
+    <string name="license_material_symbols_version">可變</string>
+    <string name="license_material_symbols_summary">根據 Apache License 2.0 授權，於整個應用程式使用的圖示字型及向量繪圖。</string>
+    <string name="license_material_symbols_url">https://developers.google.com/fonts/docs/material_symbols</string>
+
+    <string name="license_material_components_name">Material Components for Android</string>
+    <string name="license_material_components_author">The Android Open Source Project</string>
+    <string name="license_material_components_version">1.14.0</string>
+    <string name="license_material_components_summary">Material Design 3 元件及主題工具。</string>
+    <string name="license_material_components_url">https://github.com/material-components/material-components-android</string>
+
+    <string name="license_androidx_core_name">AndroidX Core KTX</string>
+    <string name="license_androidx_core_author">The Android Open Source Project</string>
+    <string name="license_androidx_core_version">1.12.0</string>
+    <string name="license_androidx_core_summary">Android 核心 Jetpack API 的 Kotlin 擴充功能。</string>
+    <string name="license_androidx_core_url">https://developer.android.com/jetpack/androidx/releases/core</string>
+
+    <string name="license_androidx_appcompat_name">AndroidX AppCompat</string>
+    <string name="license_androidx_appcompat_author">The Android Open Source Project</string>
+    <string name="license_androidx_appcompat_version">1.6.1</string>
+    <string name="license_androidx_appcompat_summary">向後相容的 AppCompatActivity 及介面輔助工具。</string>
+    <string name="license_androidx_appcompat_url">https://developer.android.com/jetpack/androidx/releases/appcompat</string>
+
+    <string name="license_material_kolor_name">Material Color Utilities (Android)</string>
+    <string name="license_material_kolor_author">materialkolor</string>
+    <string name="license_material_kolor_version">4.0.5</string>
+    <string name="license_material_kolor_summary">動態色彩及 Monet 調色板產生工具。</string>
+    <string name="license_material_kolor_url">https://github.com/materialkolor/material-color-utilities</string>
+
+    <string name="license_recyclerview_name">AndroidX RecyclerView</string>
+    <string name="license_recyclerview_author">The Android Open Source Project</string>
+    <string name="license_recyclerview_version">1.3.2</string>
+    <string name="license_recyclerview_summary">靈活的清單及轉接器容器程式庫。</string>
+    <string name="license_recyclerview_url">https://developer.android.com/jetpack/androidx/releases/recyclerview</string>
+
+    <string name="license_constraintlayout_name">AndroidX ConstraintLayout</string>
+    <string name="license_constraintlayout_author">The Android Open Source Project</string>
+    <string name="license_constraintlayout_version">2.1.4</string>
+    <string name="license_constraintlayout_summary">用於平面及響應式檢視階層的版面管理員。</string>
+    <string name="license_constraintlayout_url">https://developer.android.com/jetpack/androidx/releases/constraintlayout</string>
+
+    <string name="license_kotlin_stdlib_name">Kotlin Standard Library</string>
+    <string name="license_kotlin_stdlib_author">JetBrains</string>
+    <string name="license_kotlin_stdlib_version">2.2.21</string>
+    <string name="license_kotlin_stdlib_summary">核心 Kotlin 執行階段及標準程式庫。</string>
+    <string name="license_kotlin_stdlib_url">https://kotlinlang.org/</string>
+<string name="good_lock_required_warning">大部分模組需要安裝 Good Lock 才能運行。請確保已安裝。</string>
+    <string name="desc_gallery_assistant">批次編輯、調整大小、裁剪、浮水印。</string>
+    <string name="desc_good_lock">One UI 自訂中心。</string>
+    <string name="desc_home_up">自訂啟動器、手勢、資料夾。</string>
+    <string name="desc_quickstar">調整快速面板及狀態列。</string>
+    <string name="desc_registar">設定選單及側鍵操作。</string>
+
+    <string name="desc_camera_assistant">相機設定及控制。</string>
+    <string name="desc_clockface">鎖定螢幕及 AOD 時鐘樣式。</string>
+    <string name="desc_display_assistant">個別應用程式刷新率及逾時時間。</string>
+    <string name="desc_dropship">透過連結跨平台分享檔案。</string>
+    <string name="desc_edgelighting_plus">自訂側螢幕通知燈光效果。</string>
+    <string name="desc_edgetouch">限制邊緣觸控以防止誤觸。</string>
+    <string name="desc_galaxy_to_share">跨裝置分享 Good Lock 設定。</string>
+    <string name="desc_game_booster_plus">GPU 設定、按鍵重新映射、加速。</string>
+    <string name="desc_good_guardians">電池、記憶體及溫度管理工具中心。</string>
+    <string name="desc_keys_cafe">調整按鍵大小、重新映射及加入效果。</string>
+    <string name="desc_lockstar">編排鎖定螢幕時鐘及小工具。</string>
+    <string name="desc_memory_guardian">追蹤及清理 RAM 使用量。</string>
+    <string name="desc_multistar">增強分割畫面及彈出式檢視。</string>
+    <string name="desc_navstar">自訂導覽列按鈕。</string>
+    <string name="desc_nice_catch">追蹤震動及喚醒來源。</string>
+    <string name="desc_nice_shot">螢幕截圖及螢幕錄影選項。</string>
+    <string name="desc_notistar">儲存、搜尋及篩選通知記錄。</string>
+    <string name="desc_one_hand_operation">螢幕邊緣的拇指滑動快捷方式。</string>
+    <string name="desc_pentastic">自訂 S Pen 指標及 Air Command。</string>
+    <string name="desc_routines_plus">為日常程式提供額外觸發條件及動作。</string>
+    <string name="desc_sound_assistant">個別應用程式音量及音效。</string>
+    <string name="desc_theme_park">根據桌布顏色產生主題。</string>
+    <string name="desc_thermal_guardian">追蹤發熱來源並設定溫度限制。</string>
+    <string name="desc_wonderland">建立動態移動桌布。</string>
+<string name="status_no_internet_connection">沒有互聯網連接</string>
+<string name="status_fail_to_load_releases">無法載入版本資料</string>
+<string name="status_checking_for_updates">正在檢查更新</string>
+<string name="status_update_is_available">有更新可供下載</string>
+<string name="status_up_to_date">已是最新版本</string>
+<string name="module_sdk_warning_content_desc">%1$s SDK 警告</string>
+<string name="module_sdk_mismatch_newer">此應用程式專為較新版本的 One UI 而設，在您目前的裝置上可能出現相容性問題</string>
+<string name="module_sdk_mismatch_older">此應用程式專為較舊版本的 One UI 而設，在您目前的裝置上可能出現相容性問題</string>
+<string name="dialog_confirm">確認</string>
+<string name="settings_sdk_check_title">目標 SDK 警告</string>
+<string name="settings_sdk_check_desc">當已安裝的模組以不同 SDK 為目標時顯示警告</string>
+<string name="settings_sdk_check_content_desc">切換目標 SDK 警告</string>
+<string name="desc_app_booster">最佳化應用程式的可執行檔案。</string>
+<string name="desc_media_file_guardian">清理損壞或隱藏的媒體檔案。</string>
+<string name="desc_battery_guardian">阻止不良應用程式行為，節省電量。</string>
+<string name="desc_battery_tracker">追蹤每日及每週電池使用量。</string>
+</resources>

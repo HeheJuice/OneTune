@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">OneTune</string>
+    <string name="back_content_desc">Back</string>
+    <string name="app_desc_short">A 3rd Party launcher of your favorite customization apps</string>
+
+    <!-- ═══════ Bottom navigation ═══════ -->
+    <string name="nav_home">Home</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_updater">Updater</string>
+
+    <!-- ═══════ Settings ═══════ -->
+    <string name="settings_group_general">General</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_desc">Choose the app display language</string>
+    <string name="language_picker_title">Select language</string>
+    <string name="language_picker_subtitle">Choose a display language for the app</string>
+    <string name="lang_follow_system">Follow system</string>
+    <string name="lang_english">English</string>
+    <string name="lang_japanese">日本語</string>
+    <string name="lang_korean">한국어</string>
+    <string name="lang_zh_hk">繁體中文（香港）</string>
+    <string name="lang_zh_tw">繁體中文（台灣）</string>
+    <string name="lang_zh_cn">简体中文</string>
+    <string name="lang_zh_fake">偽中國語</string>
+    <string name="lang_yue">粵語</string>
+    <string name="lang_yue_cn">粵語（簡體）</string>
+
+    <!-- ═══════ Home — Crash Logs ═══════ -->
+    <string name="home_group_crash_logs">Recent Crash Logs</string>
+    <string name="home_no_crash_logs">No crash logs found</string>
+    
+    <!-- ═══════ Shared dialog buttons ═══════ -->
+    <string name="tangent_cancel">Cancel</string>
+    <string name="action_select">Select</string>
+
+    <!-- ═══════ Updater — Header / version ═══════ -->
+    <string name="setting_updates_and_about">Check for Updates &amp; About App</string>
+    <string name="version_format">Version %1$s</string>
+    <string name="version_tag_release">Release</string>
+
+    <!-- ═══════ Updater — Status ═══════ -->
+    <string name="update_checking">Checking for updates…</string>
+    <string name="update_new_version">New version available: %1$s</string>
+    <string name="update_latest">You are on the latest version (%1$s)</string>
+    <string name="update_server_error">Failed to check updates (server error)</string>
+    <string name="update_connection_error">Could not connect to GitHub</string>
+    <string name="sign_unmatches">Update checker disabled due to unofficial app version</string>
+
+    <!-- ═══════ Updater — Download / Install ═══════ -->
+    <string name="zero_percent">0%</string>
+    <string name="progress_format">%1$d%%</string>
+    <string name="action_download">Download</string>
+    <string name="action_install">Install</string>
+    <string name="download_failed">Download failed</string>
+    <string name="allow_unknown_sources">Please allow installation from unknown sources</string>
+    <string name="no_app_found_install">No app found to install APK</string>
+    <string name="install_error">Install error: %1$s</string>
+
+    <!-- ═══════ Updater — Info group ═══════ -->
+    <string name="view_source_code">View Repository</string>
+    <string name="desc_source">Check for repository of this app on GitHub</string>
+    <string name="view_license">View License</string>
+    <string name="desc_license">View 3rd Party Usage and License for them and this app</string>
+    <string name="view_privacy">Review Privacy Policy</string>
+    <string name="desc_privacy">Learn how this application manages user data</string>
+
+    <!-- ═══════ Updater — Acknowledgments ═══════ -->
+    <string name="acknowledgments">Acknowledgments</string>
+    <string name="credit_hehejuice_desc">Developer of this App</string>
+    <string name="credit_mortis_desc">Monet Color Helps</string>
+    <string name="credit_material_desc">Material Design components used in this app</string>
+    <string name="credit_google_desc">Uses Material Design icons</string>
+    <string name="credit_noto_desc">Noto Fonts are used in this app</string>
+
+    <!-- ═══════ Cosine — Details of Acknowledge ═══════ -->
+    <string name="cosine_details_title">Details of Acknowledge</string>
+    <string name="cosine_group_data">Data</string>
+    <string name="cosine_group_links">Related Links</string>
+    <string name="cosine_github_title">GitHub</string>
+    <string name="cosine_github_desc">View the repository and profile on GitHub</string>
+    <string name="cosine_open_failed">No app found to open this link</string>
+    <string name="cosine_other_projects_title">Check out other projects by "%1$s"</string>
+
+    <!-- ═══════ Welcome — Page 1 ═══════ -->
+    <string name="welcome_to">Welcome to</string>
+    <string name="welcome_line_1">OneTune</string>
+    <string name="welcome_disclaimer">A 3rd Party launcher of your favorite customization apps</string>
+    <string name="welcome_continue">Continue</string>
+    <string name="tangent_exit">Exit</string>
+
+    <!-- ═══════ Welcome — Page 2 (Review) ═══════ -->
+    <string name="welcome_for_your_review">For your review</string>
+    <string name="welcome_agree_to_terms">I agree to the Privacy Policy and License</string>
+
+    <!-- ═══════ Welcome — Page 5 (Unknown Signature) ═══════ -->
+    <string name="welcome_unknown_signature_title">Unknown Signature</string>
+    <string name="welcome_unknown_signature_desc">This app is not signed by the official developer. It may be a modified or repackaged build, and could pose a security risk. We strongly recommend downloading the official version from the repository below.</string>
+    <string name="welcome_unknown_signature_acknowledge">I understand the danger and want to continue anyway</string>
+    <string name="welcome_continue_anyway">Continue Anyway</string>
+
+    <!-- ═══════ Welcome — Page 4 (All Set / Updated) ═══════ -->
+    <string name="all_set_up">All Set!</string>
+    <string name="all_set_up_desc">Everything is ready.</string>
+    <string name="all_set_up_icon_desc">All set</string>
+    <string name="enter_app">Enter App</string>
+    <string name="update_success_title">Updated Successfully</string>
+    <string name="update_success_desc">We hope you enjoy the new version!</string>
+    <string name="whats_new_title">What\'s New?</string>
+    <string name="whats_new_desc">Tap to explore what\'s new</string>
+    <string name="home_no_modules_installed">No installed Good Lock modules found</string>
+    <string name="home_launch_module_failed">Unable to open %1$s</string>
+    <string name="module_section_installed">Installed</string>
+    <string name="module_section_not_installed">Not Installed</string>
+    <string name="module_info_content_desc">%1$s info</string>
+    <string name="module_download_content_desc">Download %1$s</string>
+    <string name="update_latest_installed">Latest version installed</string>
+    <string name="update_available">Update available</string>
+    <string name="settings_group_other">Other</string>
+    <string name="settings_about_onetone">About OneTone</string>
+    <string name="settings_about_onetone_desc">Version info, source code, license, and acknowledgments</string>
+    <!-- UpdatePageActivity: Copyright row -->
+<string name="view_copyright">Copyright &amp; Licenses</string>
+<string name="desc_copyright">Open source libraries and icon attributions</string>
+
+<!-- Copyright Activity -->
+<string name="copyright_title">Open Source License</string>
+<string name="copyright_license_apache_2_0">Apache License 2.0</string>
+<string name="copyright_dialog_version_fmt">Version %1$s</string>
+<string name="copyright_dialog_open_url">Visit Home Page</string>
+<string name="copyright_dialog_close">Close</string>
+
+<!-- Licenses (matched to build.gradle.kts + Material Symbols) -->
+<string name="license_material_symbols_name">Material Symbols</string>
+<string name="license_material_symbols_author">Google</string>
+<string name="license_material_symbols_version">Variable</string>
+<string name="license_material_symbols_summary">Icon font and vector drawables used across the app under Apache License 2.0.</string>
+<string name="license_material_symbols_url">https://developers.google.com/fonts/docs/material_symbols</string>
+
+<string name="license_material_components_name">Material Components for Android</string>
+<string name="license_material_components_author">The Android Open Source Project</string>
+<string name="license_material_components_version">1.14.0</string>
+<string name="license_material_components_summary">Material Design 3 components and theming utilities.</string>
+<string name="license_material_components_url">https://github.com/material-components/material-components-android</string>
+
+<string name="license_androidx_core_name">AndroidX Core KTX</string>
+<string name="license_androidx_core_author">The Android Open Source Project</string>
+<string name="license_androidx_core_version">1.12.0</string>
+<string name="license_androidx_core_summary">Kotlin extensions for Android core Jetpack APIs.</string>
+<string name="license_androidx_core_url">https://developer.android.com/jetpack/androidx/releases/core</string>
+
+<string name="license_androidx_appcompat_name">AndroidX AppCompat</string>
+<string name="license_androidx_appcompat_author">The Android Open Source Project</string>
+<string name="license_androidx_appcompat_version">1.6.1</string>
+<string name="license_androidx_appcompat_summary">Backward-compatible AppCompatActivity and UI helpers.</string>
+<string name="license_androidx_appcompat_url">https://developer.android.com/jetpack/androidx/releases/appcompat</string>
+
+<string name="license_material_kolor_name">Material Color Utilities (Android)</string>
+<string name="license_material_kolor_author">materialkolor</string>
+<string name="license_material_kolor_version">4.0.5</string>
+<string name="license_material_kolor_summary">Dynamic color and Monet palette generation utilities.</string>
+<string name="license_material_kolor_url">https://github.com/materialkolor/material-color-utilities</string>
+
+<string name="license_recyclerview_name">AndroidX RecyclerView</string>
+<string name="license_recyclerview_author">The Android Open Source Project</string>
+<string name="license_recyclerview_version">1.3.2</string>
+<string name="license_recyclerview_summary">Flexible list and adapter container library.</string>
+<string name="license_recyclerview_url">https://developer.android.com/jetpack/androidx/releases/recyclerview</string>
+
+<string name="license_constraintlayout_name">AndroidX ConstraintLayout</string>
+<string name="license_constraintlayout_author">The Android Open Source Project</string>
+<string name="license_constraintlayout_version">2.1.4</string>
+<string name="license_constraintlayout_summary">Layout manager for flat and responsive view hierarchies.</string>
+<string name="license_constraintlayout_url">https://developer.android.com/jetpack/androidx/releases/constraintlayout</string>
+
+<string name="license_kotlin_stdlib_name">Kotlin Standard Library</string>
+<string name="license_kotlin_stdlib_author">JetBrains</string>
+<string name="license_kotlin_stdlib_version">2.2.21</string>
+<string name="license_kotlin_stdlib_summary">Core Kotlin runtime and standard library.</string>
+<string name="license_kotlin_stdlib_url">https://kotlinlang.org/</string>
+    <string name="good_lock_required_warning">Most modules require Good Lock to be installed in order to run. Please make sure it is installed.</string>
+    <string name="desc_gallery_assistant">Batch edit, resize, crop, watermark.</string>
+    <string name="desc_good_lock">One UI customization hub.</string>
+    <string name="desc_home_up">Customize launcher, gestures, folders.</string>
+    <string name="desc_quickstar">Tune Quick Panel and status bar.</string>
+    <string name="desc_registar">Settings menu and side-key actions.</string>
+
+    <string name="desc_camera_assistant">Camera settings and controls.</string>
+    <string name="desc_clockface">Lock screen and AOD clock styles.</string>
+    <string name="desc_display_assistant">Per-app refresh rate and timeout.</string>
+    <string name="desc_dropship">Share files via links cross-platform.</string>
+    <string name="desc_edgelighting_plus">Customize edge notification light effects.</string>
+    <string name="desc_edgetouch">Restrict edge touch to prevent mis-taps.</string>
+    <string name="desc_galaxy_to_share">Share Good Lock settings across devices.</string>
+    <string name="desc_game_booster_plus">GPU settings, key remapping, boost.</string>
+    <string name="desc_good_guardians">Battery, memory, thermal tools hub.</string>
+    <string name="desc_keys_cafe">Resize keys, remap, add effects.</string>
+    <string name="desc_lockstar">Arrange lock screen clocks, widgets.</string>
+    <string name="desc_memory_guardian">Track and clean RAM usage.</string>
+    <string name="desc_multistar">Enhance split-screen and pop-up view.</string>
+    <string name="desc_navstar">Customize navigation bar buttons.</string>
+    <string name="desc_nice_catch">Trace vibration and wake sources.</string>
+    <string name="desc_nice_shot">Screenshot and screen recording options.</string>
+    <string name="desc_notistar">Save, search, filter notification history.</string>
+    <string name="desc_one_hand_operation">Thumb swipe shortcuts on screen edges.</string>
+    <string name="desc_pentastic">Customize S Pen pointer and Air Command.</string>
+    <string name="desc_routines_plus">Extra triggers and actions for routines.</string>
+    <string name="desc_sound_assistant">Per-app volume and audio effects.</string>
+    <string name="desc_theme_park">Generate themes from wallpaper colors.</string>
+    <string name="desc_thermal_guardian">Track heat sources, set thermal limits.</string>
+    <string name="desc_wonderland">Create dynamic moving wallpapers.</string>
+    <string name="status_no_internet_connection">No internet connection</string>
+    <string name="status_fail_to_load_releases">Fail to load releases</string>
+    <string name="status_checking_for_updates">Checking for updates</string>
+    <string name="status_update_is_available">An update is available</string>
+    <string name="status_up_to_date">Up to date</string>
+    <string name="module_sdk_warning_content_desc">%1$s SDK warning</string>
+    <string name="module_sdk_mismatch_newer">This app is designed for newer version of OneUI and may have compatibility problems on your current device</string>
+    <string name="module_sdk_mismatch_older">This app is designed for older version of OneUI and may have compatibility problems on your current device</string>
+    <string name="dialog_confirm">Confirm</string>
+    <string name="settings_sdk_check_title">Target SDK warning</string>
+    <string name="settings_sdk_check_desc">Show a warning when an installed module targets a different SDK</string>
+    <string name="settings_sdk_check_content_desc">Toggle target SDK warning</string>
+<string name="desc_app_booster">Optimizes app executable files.</string>
+<string name="desc_media_file_guardian">Cleans broken or hidden media files.</string>
+<string name="desc_battery_guardian">Blocks bad app behavior, saves power.</string>
+<string name="desc_battery_tracker">Tracks daily and weekly battery usage.</string>
+</resources>

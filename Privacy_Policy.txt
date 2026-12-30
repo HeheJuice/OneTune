@@ -1,0 +1,37 @@
+Privacy Policy for OneTune
+Last updated: December 30, 2026
+
+OneTune ("the App", package name: com.HeheJuice.OneTune) is developed by HeheJuice. This Privacy Policy explains how the App handles your information when you use it.
+
+1. Information Collection and Use
+OneTune does NOT collect, store, transmit, or share any personal information, usage analytics, or tracking data with the developer or any third-party servers. There are no accounts, ads, or analytics SDKs in the App.
+
+2. Permissions and How They Are Used
+To provide its core features, the App requests the following permissions:
+- INTERNET & ACCESS_NETWORK_STATE: Used to check for app updates, fetch developer repository descriptions and avatars from GitHub, and verify network connectivity.
+- QUERY_ALL_PACKAGES & Package Visibility (<queries>): Used locally on your device to detect whether Samsung Good Lock, Good Guardians, and related modules are installed, retrieve their display names, version names, icons, and optional target SDK versions, and launch them directly. This list of installed apps is never uploaded or shared.
+- VIBRATE: Used solely to provide haptic feedback when interacting with buttons and menus.
+
+3. Local Storage and Caching
+The App stores data strictly locally on your device:
+- Preferences (app_prefs): Stores your selected language preference, target SDK mismatch check toggle, and onboarding verification state (app version and APK signing certificate SHA-256 hash).
+- Cache: Temporarily caches developer avatars (PNG) and GitHub repository descriptions (JSON) in the app's private cache directory to reduce network requests.
+- Android Backup: allowBackup is set to false, so your app data is not automatically backed up to cloud services by the system.
+
+4. Third-Party Services and External Links
+The App connects to or opens links to the following third-party services:
+- GitHub (api.github.com / github.com): Accessed to check for the latest release, load developer avatars, and fetch repository descriptions. When you open source code, license, privacy policy, or release links, you are directed to GitHub.
+- APKMirror (apkmirror.com): When you tap to download or update a Good Lock / Good Guardians module, the App opens the corresponding page in your default web browser.
+- Telegram & Instagram: Optional external links on the developer details page open the respective platforms in your browser or app.
+
+The developer has no control over, and assumes no responsibility for, the privacy practices of these third-party websites or services. Please review their respective privacy policies.
+
+5. Children's Privacy
+OneTune does not knowingly collect any personal information from anyone, including children under the age of 13.
+
+6. Changes to This Privacy Policy
+This Privacy Policy may be updated from time to time. Any changes will be posted in the official GitHub repository (https://github.com/HeheJuice/OneTune/blob/main/Privacy_Policy.txt).
+
+7. Contact Us
+If you have any questions about this Privacy Policy, you can reach out via GitHub at:
+https://github.com/HeheJuice/OneTune

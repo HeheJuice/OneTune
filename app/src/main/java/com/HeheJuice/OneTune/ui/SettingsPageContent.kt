@@ -6,6 +6,7 @@ import android.content.Intent
 import android.content.res.ColorStateList
 import android.content.res.Configuration
 import android.graphics.Color
+import android.graphics.PorterDuff
 import android.graphics.Typeface
 import android.graphics.drawable.ColorDrawable
 import android.graphics.drawable.GradientDrawable
@@ -37,14 +38,22 @@ class SettingsPageContent(private val activity: AppCompatActivity) {
         private const val KEY_PENDING_LANG_FADE = "pending_language_fade_in"
         private const val KEY_USER_LANGUAGE_TAG = "user_language_tag"
         private const val KEY_CHECK_TARGET_SDK = "check_target_sdk_mismatch"
+        private const val KEY_SKIP_HOME_UP_LOADING = "skip_home_up_loading"
 
         fun isSdkCheckEnabled(context: Context): Boolean =
             context.getSharedPreferences("app_prefs", Context.MODE_PRIVATE)
                 .getBoolean(KEY_CHECK_TARGET_SDK, false)
+
+        fun isSkipHomeUpLoadingEnabled(context: Context): Boolean =
+            context.getSharedPreferences("app_prefs", Context.MODE_PRIVATE)
+                .getBoolean(KEY_SKIP_HOME_UP_LOADING, false)
     }
+
+    private data class BadgeStyle(val bgColor: Int, val fgColor: Int)
 
     private var languageDescView: TextView? = null
     private var sdkCheckSwitch: MaterialSwitch? = null
+    private var skipHomeUpSwitch: MaterialSwitch? = null
 
     private var surfaceBrightColor: Int = 0
     private var onSurfaceColor: Int = 0
@@ -64,6 +73,49 @@ class SettingsPageContent(private val activity: AppCompatActivity) {
     fun refreshStatusIcons() {
         languageDescView?.text = getCurrentLanguageLabel()
         sdkCheckSwitch?.isChecked = isSdkCheckEnabled(activity)
+        skipHomeUpSwitch?.isChecked = isSkipHomeUpLoadingEnabled(activity)
+    }
+
+    private fun badgeStyleFor(key: String, isDark: Boolean): BadgeStyle = when (key) {
+        "language" -> if (isDark) {
+            BadgeStyle(Color.parseColor("#004D40"), Color.parseColor("#80CBC4"))
+        } else {
+            BadgeStyle(Color.parseColor("#E0F2F1"), Color.parseColor("#00695C"))
+        }
+        "sdk_check" -> if (isDark) {
+            BadgeStyle(Color.parseColor("#4E342E"), Color.parseColor("#FFD54F"))
+        } else {
+            BadgeStyle(Color.parseColor("#FFF8E1"), Color.parseColor("#B26A00"))
+        }
+        "skip_home_up" -> if (isDark) {
+            BadgeStyle(Color.parseColor("#283593"), Color.parseColor("#9FA8DA"))
+        } else {
+            BadgeStyle(Color.parseColor("#EDE7F6"), Color.parseColor("#3949AB"))
+        }
+        else -> if (isDark) {
+            BadgeStyle(Color.parseColor("#0D47A1"), Color.parseColor("#90CAF9"))
+        } else {
+            BadgeStyle(Color.parseColor("#E3F2FD"), Color.parseColor("#1565C0"))
+        }
+    }
+
+    private fun makeSettingsBadgeIcon(
+        drawableRes: Int,
+        style: BadgeStyle
+    ): ImageView = ImageView(activity).apply {
+        val size = dpToPx(36f)
+        val pad = dpToPx(8f)
+        layoutParams = LinearLayout.LayoutParams(size, size).apply {
+            marginEnd = dpToPx(16f)
+        }
+        background = GradientDrawable().apply {
+            shape = GradientDrawable.OVAL
+            setColor(style.bgColor)
+        }
+        setPadding(pad, pad, pad, pad)
+        scaleType = ImageView.ScaleType.CENTER_INSIDE
+        setImageDrawable(ContextCompat.getDrawable(activity, drawableRes))
+        setColorFilter(style.fgColor, PorterDuff.Mode.SRC_ATOP)
     }
 
     private fun makeRowRipple(
@@ -152,12 +204,9 @@ class SettingsPageContent(private val activity: AppCompatActivity) {
             }
         }
 
-        langRow.addView(ImageView(activity).apply {
-            setImageDrawable(ContextCompat.getDrawable(activity, R.drawable.language_24px))
-            setColorFilter(onSurfaceVariantColor, android.graphics.PorterDuff.Mode.SRC_ATOP)
-            layoutParams = LinearLayout.LayoutParams(dpToPx(24f), dpToPx(24f))
-                .apply { marginEnd = dpToPx(16f) }
-        })
+        langRow.addView(
+            makeSettingsBadgeIcon(R.drawable.language_24px, badgeStyleFor("language", isDark))
+        )
 
         val langTextCol = LinearLayout(activity).apply {
             orientation = LinearLayout.VERTICAL
@@ -181,7 +230,7 @@ class SettingsPageContent(private val activity: AppCompatActivity) {
 
         langRow.addView(ImageView(activity).apply {
             setImageDrawable(ContextCompat.getDrawable(activity, R.drawable.arrow_forward_24px))
-            setColorFilter(onSurfaceVariantColor, android.graphics.PorterDuff.Mode.SRC_ATOP)
+            setColorFilter(onSurfaceVariantColor, PorterDuff.Mode.SRC_ATOP)
             layoutParams = LinearLayout.LayoutParams(dpToPx(24f), dpToPx(24f))
                 .apply { marginStart = dpToPx(8f) }
         })
@@ -194,23 +243,23 @@ class SettingsPageContent(private val activity: AppCompatActivity) {
 
         val prefs = activity.getSharedPreferences("app_prefs", Context.MODE_PRIVATE)
         var isSdkCheckActive = prefs.getBoolean(KEY_CHECK_TARGET_SDK, false)
+        var isSkipHomeUpActive = prefs.getBoolean(KEY_SKIP_HOME_UP_LOADING, false)
 
         val sdkRow = LinearLayout(activity).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
-            background = makeRowRipple(surfaceBrightColor, innerR, outerR)
+            background = makeRowRipple(surfaceBrightColor, innerR, innerR)
             setPadding(dpToPx(20f), dpToPx(14f), dpToPx(20f), dpToPx(14f))
             setMinimumHeight(dpToPx(64f))
             isClickable = true; isFocusable = true
-            layoutParams = LinearLayout.LayoutParams(MP, WC)
+            layoutParams = LinearLayout.LayoutParams(MP, WC).apply {
+                bottomMargin = dpToPx(2f)
+            }
         }
 
-        sdkRow.addView(ImageView(activity).apply {
-            setImageDrawable(ContextCompat.getDrawable(activity, R.drawable.priority_high_24px))
-            setColorFilter(onSurfaceVariantColor, android.graphics.PorterDuff.Mode.SRC_ATOP)
-            layoutParams = LinearLayout.LayoutParams(dpToPx(24f), dpToPx(24f))
-                .apply { marginEnd = dpToPx(16f) }
-        })
+        sdkRow.addView(
+            makeSettingsBadgeIcon(R.drawable.priority_high_24px, badgeStyleFor("sdk_check", isDark))
+        )
 
         val sdkTextCol = LinearLayout(activity).apply {
             orientation = LinearLayout.VERTICAL
@@ -252,6 +301,61 @@ class SettingsPageContent(private val activity: AppCompatActivity) {
         }
 
         langGroup.addView(sdkRow)
+
+        val skipHomeUpRow = LinearLayout(activity).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            background = makeRowRipple(surfaceBrightColor, innerR, outerR)
+            setPadding(dpToPx(20f), dpToPx(14f), dpToPx(20f), dpToPx(14f))
+            setMinimumHeight(dpToPx(64f))
+            isClickable = true; isFocusable = true
+            layoutParams = LinearLayout.LayoutParams(MP, WC)
+        }
+
+        skipHomeUpRow.addView(
+            makeSettingsBadgeIcon(R.drawable.skip_next_24px, badgeStyleFor("skip_home_up", isDark))
+        )
+
+        val skipHomeUpTextCol = LinearLayout(activity).apply {
+            orientation = LinearLayout.VERTICAL
+            layoutParams = LinearLayout.LayoutParams(0, WC, 1f)
+        }
+        skipHomeUpTextCol.addView(TextView(activity).apply {
+            text = activity.getString(R.string.settings_skip_home_up_loading_title)
+            textSize = 16f
+            setTextColor(onSurfaceColor)
+        })
+        skipHomeUpTextCol.addView(TextView(activity).apply {
+            text = activity.getString(R.string.settings_skip_home_up_loading_desc)
+            textSize = 14f
+            setTextColor(onSurfaceVariantColor)
+            alpha = 0.7f
+            layoutParams = LinearLayout.LayoutParams(WC, WC).apply { topMargin = dpToPx(2f) }
+        })
+        skipHomeUpRow.addView(skipHomeUpTextCol)
+
+        val skipHomeUpSwitchView = activity.layoutInflater
+            .inflate(R.layout.switch_material, skipHomeUpRow, false) as MaterialSwitch
+
+        skipHomeUpSwitchView.apply {
+            isChecked = isSkipHomeUpActive
+            contentDescription = activity.getString(R.string.settings_skip_home_up_loading_content_desc)
+        }
+        skipHomeUpSwitch = skipHomeUpSwitchView
+        skipHomeUpRow.addView(skipHomeUpSwitchView)
+
+        skipHomeUpRow.setOnClickListener {
+            OptimizeEngine.vibrateTick(activity)
+            skipHomeUpSwitchView.isChecked = !skipHomeUpSwitchView.isChecked
+        }
+
+        skipHomeUpSwitchView.setOnCheckedChangeListener { _, isChecked ->
+            isSkipHomeUpActive = isChecked
+            prefs.edit().putBoolean(KEY_SKIP_HOME_UP_LOADING, isChecked).apply()
+            (activity as? TangentHome)?.refreshHomeModules()
+        }
+
+        langGroup.addView(skipHomeUpRow)
         root.addView(langGroup)
 
         // ── Other group ──
@@ -277,12 +381,9 @@ class SettingsPageContent(private val activity: AppCompatActivity) {
             layoutParams = LinearLayout.LayoutParams(MP, WC)
         }
 
-        aboutRow.addView(ImageView(activity).apply {
-            setImageDrawable(ContextCompat.getDrawable(activity, R.drawable.info_24px))
-            setColorFilter(onSurfaceVariantColor, android.graphics.PorterDuff.Mode.SRC_ATOP)
-            layoutParams = LinearLayout.LayoutParams(dpToPx(24f), dpToPx(24f))
-                .apply { marginEnd = dpToPx(16f) }
-        })
+        aboutRow.addView(
+            makeSettingsBadgeIcon(R.drawable.info_24px, badgeStyleFor("about", isDark))
+        )
 
         val aboutTextCol = LinearLayout(activity).apply {
             orientation = LinearLayout.VERTICAL
@@ -304,7 +405,7 @@ class SettingsPageContent(private val activity: AppCompatActivity) {
 
         aboutRow.addView(ImageView(activity).apply {
             setImageDrawable(ContextCompat.getDrawable(activity, R.drawable.arrow_forward_24px))
-            setColorFilter(onSurfaceVariantColor, android.graphics.PorterDuff.Mode.SRC_ATOP)
+            setColorFilter(onSurfaceVariantColor, PorterDuff.Mode.SRC_ATOP)
             layoutParams = LinearLayout.LayoutParams(dpToPx(24f), dpToPx(24f))
                 .apply { marginStart = dpToPx(8f) }
         })
@@ -438,7 +539,7 @@ class SettingsPageContent(private val activity: AppCompatActivity) {
         val maxDialogH = (screenH * 0.85f).toInt()
         val reserved = dpToPx(210f)
         val maxListH = (maxDialogH - reserved).coerceAtLeast(dpToPx(120f))
-        val listH = minOf(total * (rowH + gap) + dpToPx(4f) * 2, maxListH)
+        val listH = min(total * (rowH + gap) + dpToPx(4f) * 2, maxListH)
 
         val scroll = ScrollView(activity).apply {
             isVerticalScrollBarEnabled = false
@@ -515,7 +616,7 @@ class SettingsPageContent(private val activity: AppCompatActivity) {
                     ContextCompat.getDrawable(activity, R.drawable.check_24px))
                 setColorFilter(
                     onPrimaryContainer,
-                    android.graphics.PorterDuff.Mode.SRC_ATOP)
+                    PorterDuff.Mode.SRC_ATOP)
                 visibility = android.view.View.GONE
                 layoutParams = LinearLayout.LayoutParams(dpToPx(24f), dpToPx(24f))
                     .apply { marginStart = dpToPx(12f) }
